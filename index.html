@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priya Lamichhane</title>
+<meta name="claude:search" content="A personal website for a lawyer and policy researcher, with a portrait over an illustrated mountain-to-coast hero, a research focus section, an upcoming talk banner, a work timeline drawn as bars, publications, honours, teaching, education and contact details. Deep ultramarine and white with a rhododendron red accent. An academic portfolio or researcher homepage.">
+<link rel="canonical" href="https://priyalamichhane.com.np/">
+<meta property="og:title" content="Priya Lamichhane">
+<meta property="og:description" content="Lawyer and policy researcher working on digital governance, open data and the rights of young people online.">
+<meta property="og:image" content="https://priyalamichhane.com.np/assets/priya.jpg">
+<meta property="og:type" content="website">
+<meta name="description" content="Priya Lamichhane is a Nepalese lawyer and policy researcher working on digital governance, open data, children's rights online and youth advocacy in South Asia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1230);
+--ink:light-dark(#121a3a,#eef0fa);
+--mute:light-dark(#4a5275,#a9b0d4);
+--line:light-dark(#dfe3f3,#26305e);
+--blue:#1d2f8f;--blue2:#14216b;--deep:#0b1230;
+--red:light-dark(#d42a46,#ff5a72);
+--tint:light-dark(#f2f4fc,#111a42);
+--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+a:hover{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+img,svg{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4vw,46px);margin-bottom:28px}
+h3{font-size:21px;line-height:1.25}
+p{margin:0 0 14px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:clamp(19px,1.6vw,22px);color:var(--mute);max-width:62ch}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--blue2);color:#fff;padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.mark{font-family:var(--serif);font-weight:600;font-size:20px;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;padding:10px 10px;font-size:15px;color:#dfe4ff;border-radius:6px}
+nav a:hover{color:#fff;background:rgba(255,255,255,.1)}
+@media(max-width:760px){header .wrap{padding-block:8px}nav{width:100%;margin-inline:-10px}}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(40px,6vw,80px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(44px,6vw,76px);letter-spacing:-.01em}
+.role{font-size:clamp(18px,1.6vw,21px);color:#cdd5ff;margin:18px 0 22px;max-width:40ch}
+.now{display:grid;gap:10px;margin:0 0 28px;padding:0;list-style:none}
+.now li{display:flex;gap:12px;align-items:baseline;font-size:16px}
+.now b{flex:none;color:#ff8597;font-weight:600;width:5.5em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;padding-bottom:clamp(32px,5vw,64px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
+.btn.solid{background:#fff;color:var(--blue2)}
+.btn.solid:hover{background:#ffe3e8;color:var(--blue2)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{border-color:#fff;color:#fff}
+.art{align-self:end;position:relative}
+.art svg{width:100%;height:auto}
+.photo{position:absolute;right:6%;top:2%;width:clamp(130px,22vw,250px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:0 0 0 10px rgba(255,255,255,.15)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.art{margin-inline:calc(-1*max(5vw,16px))}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.about .body p{max-width:64ch}
+.focus{display:grid;gap:0;align-content:start;border-top:2px solid var(--ink)}
+.focus div{padding:16px 0;border-bottom:1px solid var(--line)}
+.focus h3{font-size:19px;margin-bottom:4px}
+.focus p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+
+/* timeline */
+.work{background:var(--tint)}
+.axis,.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;align-items:center}
+.axis{font-size:13px;color:var(--mute);margin-bottom:6px}
+.axis .ticks{position:relative;height:18px}
+.axis .ticks span{position:absolute;transform:translateX(-50%)}
+.row{padding:8px 0;border-top:1px solid var(--line);cursor:default}
+.row .who{font-size:15px;line-height:1.3}
+.row .who small{display:block;color:var(--mute);font-size:13px}
+.track{position:relative;height:16px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/calc(100%/9) 100%}
+.bar{position:absolute;top:2px;bottom:2px;border-radius:4px;background:var(--blue)}
+.bar.study{background:var(--mute)}
+.bar.live{background:var(--red)}
+.key{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;color:var(--mute);margin:-12px 0 20px}
+.key i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+@media(max-width:640px){.axis,.row{grid-template-columns:1fr;gap:6px}.axis .lbl{display:none}}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px 40px;margin-top:48px}
+.roles article{border-top:2px solid var(--blue);padding-top:14px}
+.roles .meta{font-size:14px;color:var(--mute);margin:4px 0 10px}
+.roles ul{margin:0;padding-left:18px;font-size:15.5px}
+.roles li{margin-bottom:6px}
+
+/* writing */
+.pubs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:0 48px}
+.pubs li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.pubs .yr{font:600 20px/1.2 var(--serif);color:var(--red)}
+.pubs .t{font-family:var(--serif);font-size:19px;line-height:1.3;display:block}
+.pubs .w{font-size:14px;color:var(--mute)}
+
+/* honours */
+.hon{background:var(--deep);color:#eef0fa}
+.hon h2{color:#fff}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 40px}
+.hgrid div{padding:16px 0;border-top:1px solid #26305e}
+.hgrid b{display:block;font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.3;color:#fff}
+.hgrid span{font-size:14.5px;color:#a9b0d4}
+.hgrid em{font-style:normal;color:#ff8597}
+
+/* teaching + education */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.list div{padding:14px 0;border-top:1px solid var(--line)}
+.list b{display:block;font-weight:600}
+.list span{display:block;font-size:15px;color:var(--mute)}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.langs span{padding:8px 14px;border-radius:999px;background:var(--tint);font-size:15px}
+
+/* contact */
+.contact{background:var(--blue);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.contact h2{color:#fff}
+.contact p{color:#dfe4ff;max-width:52ch}
+.links{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.3)}
+.links a{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.3);text-decoration:none;font-size:17px;overflow-wrap:anywhere}
+.links a span{color:#cdd5ff;font-size:15px;text-align:right}
+.links a:hover{color:#fff}.links a:hover span{color:#fff}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+.talk{background:var(--red);color:#fff;padding-block:22px}
+.talk .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 40px;align-items:center}
+.talk img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:62% 40%;border-radius:10px}
+.talk .txt{display:grid;gap:8px}
+@media(max-width:700px){.talk .wrap{grid-template-columns:1fr}}
+.talk b{font:600 clamp(20px,2.2vw,26px)/1.2 var(--serif)}
+.talk span{color:#ffe3e8;font-size:16px}
+footer{background:var(--blue2);color:#cdd5ff;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top">Priya Lamichhane</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#writing">Writing</a><a href="#honours">Honours</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Priya Lamichhane</h1>
+      <p class="role">Lawyer and policy researcher working on digital governance, open data and the rights of young people online, across Nepal and South Asia.</p>
+      <ul class="now">
+        <li><b>Studying</b><span>M.A. Development Studies, IIT Madras</span></li>
+        <li><b>Licensed</b><span>Legal practitioner, Nepal (B.A.LLB, Tribhuvan University)</span></li>
+        <li><b>Writing on</b><span>Algorithms, attention and digital justice</span></li>
+        <li><b>Next talk</b><span><a href="#talk">Take Back Your Attention</a>, 22 December</span></li>
+      </ul>
+      <div class="btns">
+        <a class="btn solid" href="#writing">Read my research</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3fa6"/><stop offset="1" stop-color="#14216b"/></linearGradient>
+        </defs>
+        <rect width="640" height="420" fill="#1d2f8f"/>
+        <circle cx="150" cy="120" r="46" fill="#d42a46"/>
+                <!-- far range -->
+        <path d="M0 250 L70 170 L110 200 L170 120 L220 185 L260 150 L320 215 L640 215 L640 420 L0 420Z" fill="#4c62c4"/>
+        <path d="M170 120 L190 150 L178 146 L168 160 L158 142 L150 150Z" fill="#eef0fa"/>
+        <path d="M70 170 L85 190 L75 186 L64 196 L58 182Z" fill="#eef0fa"/>
+        <path d="M260 150 L276 172 L264 168 L254 178 L248 165Z" fill="#eef0fa"/>
+        <!-- mid range -->
+        <path d="M0 300 L60 240 L120 275 L190 215 L250 265 L300 240 L360 290 L640 290 L640 420 L0 420Z" fill="#2c42a8"/>
+        <path d="M190 215 L210 240 L198 236 L186 250 L176 234Z" fill="#dfe4ff" opacity=".85"/>
+        <!-- coast -->
+        <path d="M360 290 C420 300 470 296 520 300 C570 304 610 300 640 302 L640 420 L360 420Z" fill="url(#sea)"/>
+        <path d="M380 318 h60 M470 330 h80 M420 350 h70 M540 360 h60" stroke="#6f84e0" stroke-width="3" stroke-linecap="round"/>
+        <!-- near hills -->
+        <path d="M0 360 C60 320 130 330 190 345 C250 360 300 330 380 345 L380 420 L0 420Z" fill="#14216b"/>
+        <!-- route -->
+        <path d="M120 318 C220 250 360 250 520 312" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <circle cx="120" cy="318" r="7" fill="#fff"/><circle cx="120" cy="318" r="3" fill="#d42a46"/>
+        <circle cx="520" cy="312" r="7" fill="#fff"/><circle cx="520" cy="312" r="3" fill="#d42a46"/>
+        <text x="120" y="398" fill="#fff" font-family="Public Sans,sans-serif" font-size="16" font-weight="600" text-anchor="middle">Kathmandu</text>
+        <text x="520" y="398" fill="#fff" font-family="Public Sans,sans-serif" font-size="16" font-weight="600" text-anchor="middle">Chennai</text>
+      </svg>
+      <img class="photo" src="assets/priya.jpg" alt="Priya Lamichhane" width="600" height="600">
+    </div>
+  </div>
+</section>
+
+<section class="band talk" id="talk" aria-label="Upcoming talk">
+  <div class="wrap">
+    <img src="assets/speaking.jpg" alt="Priya speaking at a workshop" width="1000" height="666" loading="lazy">
+    <div class="txt">
+      <span>Upcoming talk · 22 December 2026</span>
+      <b>Take Back Your Attention: Outsmart Algorithms, Focus Better and Work Smarter</b>
+      <span>A peer-to-peer session on how feeds capture attention, with a self-assessment and a personal focus plan for every participant.</span>
+    </div>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="wrap">
+    <div class="body">
+      <h2>About</h2>
+      <p class="lede">I’m a Nepalese lawyer and development professional. I work where law meets technology and public life: how data is governed, how platforms shape what young people see, and how people get justice when harm happens online.</p>
+      <p>Over four years I have advised on cybersecurity, net neutrality, data retention and privacy for <a href="https://worldlink.com.np/">WorldLink Communications</a>, one of Nepal’s largest internet providers. I have handled regulatory and ESG compliance in the energy sector, and supported legislative drafting at Nepal’s Ministry of Finance.</p>
+      <p>At <a href="https://oknp.org/">Open Knowledge Nepal</a> I coordinated data literacy workshops, public-body datathons and the Women in Data Conference. As a member of UNICEF South Asia’s Young People’s Action Team, I helped build cross-border advocacy campaigns that bring young people’s voices into regional work.</p>
+      <p>I am now studying for an M.A. in Development Studies at IIT Madras, and my current research looks at algorithmic accountability, attention and children’s rights, and at transparency and due process in digital welfare systems.</p>
+    </div>
+    <div class="focus">
+      <div><h3>Digital governance</h3><p>Data protection, cybersecurity, telecom regulation and user consent</p></div>
+      <div><h3>Algorithms and attention</h3><p>Brevity bias, feed design and cognitive risks for children</p></div>
+      <div><h3>Open data and the right to information</h3><p>Data literacy, transparency and civic participation</p></div>
+      <div><h3>Juvenile justice and youth advocacy</h3><p>Child rights, legal literacy and youth voice in policy</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2>Work</h2>
+    <div class="key"><span><i style="background:var(--blue)"></i>Work</span><span><i style="background:var(--red)"></i>Advocacy and fellowships</span><span><i style="background:var(--mute)"></i>Study</span></div>
+    <div class="axis"><span class="lbl"></span><div class="ticks" id="ticks"></div></div>
+    <div id="rows"></div>
+
+    <div class="roles">
+      <article>
+        <h3>Legal Consultant, WorldLink Communications</h3>
+        <p class="meta">Kathmandu · March 2025 to July 2026</p>
+        <ul>
+          <li>Led legal review and audits of cybersecurity obligations, net neutrality, telecom rules and data retention laws.</li>
+          <li>Drafted and negotiated SLAs, interconnection and infrastructure agreements, and MoUs.</li>
+          <li>Served as the focal person for regulatory investigations, data handling, user consent and privacy policies.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Project Coordinator, Open Knowledge Nepal</h3>
+        <p class="meta">Kathmandu · December 2024 to May 2025</p>
+        <ul>
+          <li>Ran data literacy workshops for civic participation and youth innovation across districts.</li>
+          <li>Led Public Bodies Datathons and the Women in Data Conference, supported by UK Aid.</li>
+          <li>Shaped data-governance inputs and data services for government and non-government bodies.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Member, Young People’s Action Team, UNICEF South Asia</h3>
+        <p class="meta">Regional · June 2025 to July 2026</p>
+        <ul>
+          <li>Brought youth and child-centred insight into regional communication, humanitarian action, evaluation and research.</li>
+          <li>Co-developed cross-border advocacy campaigns across South Asia.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Assistant Compliance Officer, Vision Energy and Power</h3>
+        <p class="meta">Kathmandu · October 2023 to November 2024</p>
+        <ul>
+          <li>Advised on energy, water resource and land acquisition law for cascade hydropower projects.</li>
+          <li>Audited EIA, environmental management and CSR compliance; drafted PPAs and O&amp;M contracts.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="writing">
+  <div class="wrap">
+    <h2>Research and writing</h2>
+    <ul class="pubs" id="pubs"></ul>
+    <p style="margin-top:24px"><a href="https://www.researchgate.net/profile/Priya-Lamichhane">All papers on ResearchGate</a> · <a href="https://english.onlinekhabar.com/writer/priya-lamichhane">All articles on OnlineKhabar</a></p>
+  </div>
+</section>
+
+<section class="band hon" id="honours">
+  <div class="wrap">
+    <h2>Honours, fellowships and convenings</h2>
+    <div class="hgrid" id="hon"></div>
+  </div>
+</section>
+
+<section class="band" id="teaching">
+  <div class="wrap two">
+    <div>
+      <h2>Teaching and training</h2>
+      <div class="list" id="teach"></div>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <div class="list" id="edu"></div>
+      <div class="langs"><span>Nepali, native</span><span>English, C1 to C2</span><span>Hindi, B2 to C1</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p>I’m open to research collaborations, speaking and workshops on digital wellbeing and online safety, and conversations on data governance and youth policy in South Asia.</p>
+      <p>Based in Chennai while studying at IIT Madras, with work across Nepal and South Asia.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:priyalamichhane94@gmail.com">Email <span>priyalamichhane94@gmail.com</span></a>
+      <a href="https://www.linkedin.com/in/priya-l-b00028136/">LinkedIn <span>priya-l</span></a>
+      <a href="https://www.researchgate.net/profile/Priya-Lamichhane">ResearchGate <span>Priya-Lamichhane</span></a>
+      <a href="https://x.com/priyalamichhane">X <span>@priyalamichhane</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Priya Lamichhane</span><span>Kathmandu · Chennai</span></div></footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const START = 2019, END = 2028, span = END - START;
+const pct = y => ((y - START) / span * 100).toFixed(2) + '%';
+
+document.getElementById('ticks').innerHTML =
+  [2019,2021,2023,2025,2027].map(y => `<span style="left:${pct(y)}">${y}</span>`).join('');
+
+// years as decimals (month/12)
+const roles = [
+  ['M.A. Development Studies', 'IIT Madras', 2026.5, 2028.5, 'study'],
+  ['Legal Consultant', 'WorldLink Communications', 2025.17, 2026.5, ''],
+  ['Member, YPAT', 'UNICEF South Asia', 2025.42, 2026.5, 'live'],
+  ['Project Coordinator', 'Open Knowledge Nepal', 2024.92, 2025.33, ''],
+  ['Faculty Member', 'Capitol Hill College', 2024.42, 2026.5, ''],
+  ['Assistant Compliance Officer', 'Vision Energy and Power', 2023.75, 2024.83, ''],
+  ['Legal Intern', 'Ministry of Finance, Nepal', 2023.25, 2023.58, ''],
+  ['Legal Intern', 'Unilever Nepal', 2022.75, 2023.0, ''],
+  ['Millennium Fellow', 'UN Academic Impact', 2022.0, 2022.9, 'live'],
+  ['Facilitator', 'Youth Thinkers’ Society', 2019.92, 2022.5, 'live'],
+  ['B.A.LLB', 'National Law College, Tribhuvan University', 2019.0, 2024.0, 'study'],
+];
+document.getElementById('rows').innerHTML = roles.map(([r, o, a, b, k]) => {
+  const e = Math.min(b, END);
+  return `<div class="row"><div class="who">${esc(r)}<small>${esc(o)}</small></div><div class="track"><div class="bar ${k}" style="left:${pct(a)};width:${((e - a) / span * 100).toFixed(2)}%" title="${esc(r)}, ${esc(o)}"></div></div></div>`;
+}).join('');
+
+const RG = 'https://www.researchgate.net/profile/Priya-Lamichhane';
+const pubs = [
+  ['2026', 'Sovereign Digital Delivery: A Socio-Legal Critique of Administrative Transparency and Due Process in State Led Welfare Infrastructures', 'Article, June', RG],
+  ['2026', 'Institutionalized Inequity: A Socio-Legal Critique of Sentencing Disparities and Reintegration Barriers in Contemporary Penal Systems', 'Research, June', RG],
+  ['2026', 'Beyond the Formal Contract: A Socio-Legal Analysis of Statutory Exclusion and Safety Mandates in Informal Labor Sectors', 'Research, June', RG],
+  ['2026', 'The Algorithmic Breach: A Pan-Asian Analysis of Brevity Bias and its Cognitive Risks for Generation Alpha', 'Preprint, May', RG],
+  ['2026', 'Navigating the Visibility Gap: Algorithmic Pacing and Juvenile Justice Advocacy in South and Southeast Asia', 'Preprint, May', RG],
+  ['2026', 'The screenshot illusion and Nepal’s broken digital justice', 'Opinion, OnlineKhabar English', 'https://english.onlinekhabar.com/the-screenshot-illusion.html'],
+  ['2026', 'Are the chemicals in your home products outpacing Nepal’s laws?', 'Opinion, OnlineKhabar English', 'https://english.onlinekhabar.com/chemicals-outpacing-nepals-laws.html'],
+  ['2026', 'Recidivism, juvenile justice, and the limits of criminal prediction', 'Opinion, OnlineKhabar English, 29 January', 'https://english.onlinekhabar.com/recidivism-juvenile-justice.html'],
+  ['2024', 'Introduction to Prison and Parole System of Nepal', 'Preprint, August', RG],
+  ['2024', 'Combating Radicalism Through Education', 'Article, August', RG],
+  ['2024', 'Uprising trend of RTI with Democratic Revolution', 'Article, July', RG],
+  ['2024', 'Impact of Transferred Malice in Nepalese Society', 'Preprint, January', RG],
+  ['2024', 'A Critical Analysis on the Right to Self Defense in International Legal Framework', 'B.A.LLB thesis, National Law College', ''],
+  ['2021', 'Wilderness of Women’s Safety in Informal Employment', 'Article, SSRN Electronic Journal', RG],
+  ['2021', 'Handbook on Permanent Establishment', 'BLACC Journal', ''],
+  ['', 'A Mentor to BALLB', 'Book, co-author', ''],
+];
+document.getElementById('pubs').innerHTML = pubs.map(([y, t, w, u]) =>
+  `<li><span class="yr">${esc(y)}</span><div>${u ? `<a class="t" href="${esc(u)}">${esc(t)}</a>` : `<span class="t">${esc(t)}</span>`}<span class="w">${esc(w)}</span></div></li>`).join('');
+
+const hon = [
+  ['Young Ambassador of Peace in Asia', 'Nepal’s representative, SPARC programme, Christian Conference of Asia, Chiang Mai', '2025'],
+  ['CAYA Advocacy Fellowship', 'Youth-Action Guide Champion training, UNICEF South Asia', '2025'],
+  ['Women in Data Conference', 'Project Coordinator, supported by UK Aid in Nepal', '2025'],
+  ['Nepal Youth Summit', 'Participant, UN Country Team and Ministry of Youth and Sports', '2024'],
+  ['Right to Information', 'Activist and trained trainer, Accountability Lab Nepal', '2024'],
+  ['Global Technology Summit', 'College ambassador, Carnegie India and Ministry of External Affairs', '2023'],
+  ['Everest International MUN', 'Co-Chair, UNICEF committee, supported by the US Embassy', '2023'],
+  ['Millennium Fellowship', 'Launched “Sagyan”, a legal literacy initiative for rural communities and schools, UN Academic Impact', '2022'],
+  ['Moot courts', 'D.M. Harish Memorial International (2023) and KK Luthra Memorial; Runner-Up Best Pleader, NLC Freshers (2019)', '2019 to 2023'],
+  ['Best Presenter Award', 'International Seminar on Research and Legal Research Trend', '2020'],
+];
+document.getElementById('hon').innerHTML = hon.map(([b, s, y]) =>
+  `<div><b>${esc(b)}</b><span>${esc(s)} · <em>${esc(y)}</em></span></div>`).join('');
+
+const teach = [
+  ['Faculty Member, Capitol Hill College', 'Legal frameworks, curriculum design and research methods · 2024 to 2026'],
+  ['CSBT Trainer, V.S. Niketan School', 'Soft skills and leadership training · 2023'],
+  ['English Faculty, G4S Security Services Nepal', 'Professional communication training · 2022 to 2023'],
+  ['Facilitator, Youth Thinkers’ Society', 'Model UN coaching, negotiation and public speaking · 2019 to 2022'],
+];
+const edu = [
+  ['M.A. Development Studies', 'Indian Institute of Technology Madras · 2026 to 2028'],
+  ['B.A.LLB', 'National Law College, Tribhuvan University · 2019 to 2024 · CGPA 3.50/4.00'],
+];
+const list = a => a.map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+document.getElementById('teach').innerHTML = list(teach);
+document.getElementById('edu').innerHTML = list(edu);
+}
+</script>
+</body>
+</html>
