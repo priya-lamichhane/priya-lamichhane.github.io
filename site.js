@@ -111,3 +111,53 @@ viewer.onkeydown=e=>{
   if(e.key==='ArrowRight')displayPhoto(currentPhoto+1);
   if(e.key==='ArrowLeft')displayPhoto(currentPhoto-1);
 };
+
+// Timelines use inclusive calendar months, with overlapping roles kept separate.
+const timeline=$('.chronology');
+all('.job').forEach(button=>button.onclick=()=>{
+  for(const row of all('.job')){
+    row.setAttribute('aria-pressed',String(row===button));
+    document.getElementById(row.getAttribute('aria-controls')).hidden=row!==button;
+  }
+});
+$('#switch').onclick=()=>{
+  const duration=timeline.classList.toggle('duration');
+  $('#switch').textContent=duration?'Show calendar years ⇄':'Compare durations ⇄';
+  all('.axis span').forEach((tick,i)=>tick.textContent=duration?i*6+' mo':2022+i);
+  $('#guide').textContent=duration?'Scale from 0 to 30 months. Roles overlap, so these durations should not be added together.':'Select a bar to see what I worked on. Dates include the first and last months.';
+};
+const formats=new Map();
+for(const entry of all('.papers .line')){
+  if(entry.href.includes('/profile/'))continue;
+  const label=entry.querySelector('.meta').textContent;
+  const category=label.startsWith('Onlinekhabar')?'Commentary':label.startsWith('Book')?'Book':label.startsWith('Thesis')?'Thesis':label.includes('BLACC')?'Handbook':'Papers';
+  if(!formats.has(category))formats.set(category,[]);
+  formats.get(category).push(entry);
+}
+const total=[...formats.values()].flat().length;
+$('.catalogue p').textContent='Select a bar to explore the '+total+' works listed here, including collaborations and research assistance.';
+const maxCount=Math.max(...Array.from(formats.values(),entries=>entries.length));
+for(const [category,entries] of formats){
+  const button=document.createElement('button');
+  button.innerHTML='<span>'+category+'</span><b></b><small>'+entries.length+'</small>';
+  button.style.setProperty('--w',100*entries.length/maxCount+'%');
+  button.onclick=()=>{
+    all('.formats button').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
+    $('.results').replaceChildren(...entries.map(entry=>{
+      const a=entry.cloneNode(false);
+      a.textContent=entry.querySelector('strong').textContent;
+      a.append(entry.querySelector('svg').cloneNode(true));
+      if(entry.onclick)a.onclick=event=>{event.preventDefault();entry.click()};
+      return a;
+    }));
+  };
+  $('.formats').append(button);
+}
+$('.formats button').click();
+function progress(){
+  const limit=document.documentElement.scrollHeight-innerHeight;
+  $('.progress').style.width=(limit>0?100*scrollY/limit:0)+'%';
+}
+window.addEventListener('scroll',progress,{passive:true});
+window.addEventListener('resize',progress);
+progress();
